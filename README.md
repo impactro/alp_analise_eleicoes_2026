@@ -15,6 +15,29 @@ de Gabriel Carvalho, publicado em 30/10/2026. Seu
 é referência e objeto de replicação, não resultado independente deste repositório.
 Revisão de referência: `4a12ed014cf7927df24226f900450db7fe5b1a22`.
 
+## Reproduza as checagens dos vídeos
+
+- **Registros de mesários em duas cidades.** Confira os três pares e a
+  diferença entre pedido de leitura biométrica e registro de presença.
+  [Parecer](docs/laudo-mesarios-reel-2026.md) ·
+  [URLs oficiais, linhas, horários e hashes](resultados/mesarios-reel-2026.json) ·
+  [Script Python](scripts/conferir_mesarios_reel.py).
+- **As 17h e as hipóteses sobre ausentes.** Confira os recortes por horário,
+  o limite aritmético e a comparação de comparecimento entre turnos.
+  [Método e fontes](docs/urna-17h-e-ausencias.md) ·
+  [Resultado por UF](resultados/comparecimento-entre-turnos-2026.json) ·
+  [Script de comparecimento](scripts/conferir_comparecimento_entre_turnos.py).
+
+### Abra o método e contribua
+
+Envie um pull request neste repositório com a alegação exata, a URL da fonte
+original, edição e cobertura, os filtros e chaves usados, o comando que refaz
+a conta e uma saída pequena para conferência. Se o resultado for diferente,
+mostre a etapa em que diverge e o que a evidência permite concluir. Mantenha
+títulos eleitorais mascarados e referencie os brutos na fonte oficial.
+
+Traga também sua pergunta ou o link do vídeo ao [Pergunte Aí](https://conhecimento.crania.ia.br/pergunteai).
+
 ## O que já existe
 
 - [Linha do tempo de divulgação](docs/linha-do-tempo-divulgacao.md): 16 quadros

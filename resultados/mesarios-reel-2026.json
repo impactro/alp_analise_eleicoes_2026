@@ -1,0 +1,877 @@
+{
+  "schema": "alp.mesarios-reel.v1",
+  "archives": [
+    {
+      "city": "Bragança",
+      "uf": "PA",
+      "municipality": "04332",
+      "zone": "0013",
+      "section": "0344",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/04332/0013/0344/714a34515970764b64633534565150674661736846574e6d7632467136342d46786545646b312b6a592b303d/o03220pa0433200130344-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/04332/0013/0344/p003220-pa-m04332-z0013-s0344-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/04332/0013/0344/714a34515970764b64633534565150674661736846574e6d7632467136342d46786545646b312b6a592b303d/o03220pa0433200130344-vota.vsc",
+      "sha512": "80c3601c3e336fd60e18b7ad95a6515d66a46bd2806b32f881dde3e77e222a34cbeeef438b0a4790d23f880867ee44b4f1df42573dc12f2985f8ac5e6dcd2eb0",
+      "sha256": "7f70fdb2f6bec16818baa1705ad9359726ec236588f723d55ee8de26aa48fe48",
+      "fileLines": 6023
+    },
+    {
+      "city": "Bragança",
+      "uf": "PA",
+      "municipality": "04332",
+      "zone": "0013",
+      "section": "0344",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/04332/0013/0344/38324b46586743594b33682b61646e6867467246526e4836355947727443643439496c4377432d666c56383d/o03221pa0433200130344-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/04332/0013/0344/p003221-pa-m04332-z0013-s0344-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/04332/0013/0344/38324b46586743594b33682b61646e6867467246526e4836355947727443643439496c4377432d666c56383d/o03221pa0433200130344-vota.vsc",
+      "sha512": "32ca51f6b0bfc46e896fc2a9ec00e3b7bfd4094e568a21c4938166c45676807ded49576513a1849efb4a0da1b891107d2182587b63f600cfc5d47d8671fafae2",
+      "sha256": "47ee886241466913708e7ac3db795a867151bb908a314bf1c810bd42603082fc",
+      "fileLines": 10060
+    },
+    {
+      "city": "Rio Maria",
+      "uf": "PA",
+      "municipality": "05690",
+      "zone": "0060",
+      "section": "0050",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/05690/0060/0050/6c584870417878736e4253634e364f574e476277614158733854677044396c54326647746b4853382d52303d/o03220pa0569000600050-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/05690/0060/0050/p003220-pa-m05690-z0060-s0050-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/pa/05690/0060/0050/6c584870417878736e4253634e364f574e476277614158733854677044396c54326647746b4853382d52303d/o03220pa0569000600050-vota.vsc",
+      "sha512": "b5bed875bbc8482c75c0d88b59d58dd7e5842536270136680ba1c1075d69f6284199fb72be5a5b48377a930772240b6570b1b28ae5ffa3538e248f501a693b70",
+      "sha256": "d8ef2000d233a9a9f24754723412e1837db86fb05ee103c351ce90a32c542206",
+      "fileLines": 6519
+    },
+    {
+      "city": "Rio Maria",
+      "uf": "PA",
+      "municipality": "05690",
+      "zone": "0060",
+      "section": "0050",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/05690/0060/0050/42347647734f4e636b694a4458584a2d3365574c76535655746470326d693969724336374b5353347a35453d/o03221pa0569000600050-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/05690/0060/0050/p003221-pa-m05690-z0060-s0050-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/pa/05690/0060/0050/42347647734f4e636b694a4458584a2d3365574c76535655746470326d693969724336374b5353347a35453d/o03221pa0569000600050-vota.vsc",
+      "sha512": "1fdacd5a4a260dd3f1c665c82eaa00505512768ce401982c32e1438709c363cc27bb4f197e5ac63353205f02619148e518ad477b5aaeda63e1e5b10c0f8d3c86",
+      "sha256": "447be8454290cd4db0a0f594a784507a8db8a6276780b7808265a29c72cda9f1",
+      "fileLines": 10793
+    },
+    {
+      "city": "Porto Seguro",
+      "uf": "BA",
+      "municipality": "38075",
+      "zone": "0122",
+      "section": "0643",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/38075/0122/0643/4c463866705773776874643941674861747256736f70554641486a726f3431474b494775305070506973513d/o03220ba3807501220643-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/38075/0122/0643/p003220-ba-m38075-z0122-s0643-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/38075/0122/0643/4c463866705773776874643941674861747256736f70554641486a726f3431474b494775305070506973513d/o03220ba3807501220643-vota.vsc",
+      "sha512": "99e81b31bae98e897d0fa6e4bbe6204f987edcbc56b9e760ee73a8550dd8260a0ddd16b260f016eb8e7321c3045b4593f78efaa4a968f99ab410382cff51d099",
+      "sha256": "d26a1c744b933dcf145947bb5e1d22bc308e45fdf2fdf775a5fe8398ea087cac",
+      "fileLines": 5894
+    },
+    {
+      "city": "Porto Seguro",
+      "uf": "BA",
+      "municipality": "38075",
+      "zone": "0122",
+      "section": "0643",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/38075/0122/0643/334e4462524c2b746b336a684838663256716f6845733738456c67534b552d704762617a65765357634d413d/o03221ba3807501220643-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/38075/0122/0643/p003221-ba-m38075-z0122-s0643-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/38075/0122/0643/334e4462524c2b746b336a684838663256716f6845733738456c67534b552d704762617a65765357634d413d/o03221ba3807501220643-vota.vsc",
+      "sha512": "5b59d05cda119fc247b3aa08b3a92facc795f4305f09fe041360c8f165e862f170d67435801593ab265db435a73b07b8ce8e5365e2c943ff0a4ec947cdfb5fac",
+      "sha256": "3d8da9b930f261ce66dc251e6cddf437418424fbe6e50ada72d10e5a651eba63",
+      "fileLines": 10106
+    },
+    {
+      "city": "Casa Nova",
+      "uf": "BA",
+      "municipality": "34436",
+      "zone": "0066",
+      "section": "0249",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/34436/0066/0249/5131426f784b4278672d68454a784a79527130542d4b43784737474667445132506c6b63562b73762d73303d/o03220ba3443600660249-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/34436/0066/0249/p003220-ba-m34436-z0066-s0249-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/ba/34436/0066/0249/5131426f784b4278672d68454a784a79527130542d4b43784737474667445132506c6b63562b73762d73303d/o03220ba3443600660249-vota.vsc",
+      "sha512": "2f41db665b413e06a3623ef2c1d71032348ee43d7ba51e08c26e792959c66b860863851fe3c04511fdb08c3d559ac07eed8d0e80d51df1e65237a1a090656899",
+      "sha256": "77c02cf8d80fef040cf427bf3f1d29ab7dfbec047a16a1ea5134cc1b4f018bf9",
+      "fileLines": 7096
+    },
+    {
+      "city": "Casa Nova",
+      "uf": "BA",
+      "municipality": "34436",
+      "zone": "0066",
+      "section": "0249",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/34436/0066/0249/614b31414a33594b7a50367239414e4a4b426c7a75304d4b4835542d496e324a6b676a61486379317348733d/o03221ba3443600660249-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/34436/0066/0249/p003221-ba-m34436-z0066-s0249-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/ba/34436/0066/0249/614b31414a33594b7a50367239414e4a4b426c7a75304d4b4835542d496e324a6b676a61486379317348733d/o03221ba3443600660249-vota.vsc",
+      "sha512": "be35b51324bad1c875388c8a7e8d22af150cd71a96e8ceb931a4834a0bdc2ef766c4fa14b88e1c1cda38fbe2454035801bc80b70c394391991ba6f71700e6206",
+      "sha256": "7988f874ad160d167f7c4985fd492c2328afdf21694525965f39ff310dc524d6",
+      "fileLines": 11443
+    },
+    {
+      "city": "Limeira",
+      "uf": "SP",
+      "municipality": "66397",
+      "zone": "0066",
+      "section": "0200",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/66397/0066/0200/535a48714c556279575741624c32456256386a7337696b6a5861516e3756747153642d455a7a6131556d673d/o03220sp6639700660200-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/66397/0066/0200/p003220-sp-m66397-z0066-s0200-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/66397/0066/0200/535a48714c556279575741624c32456256386a7337696b6a5861516e3756747153642d455a7a6131556d673d/o03220sp6639700660200-vota.vsc",
+      "sha512": "6c3b0b63f9333983e1e3850691ec12d913dc5b8d4c699da1a475b741e763b2c009a9562041b454efb10cd627ed3857b11646ee6d25fda9a3281b95ae9906ed5a",
+      "sha256": "566b45eff074caf8d4880d1adcc02d05a29aed6a56b8c9ead4e767e52f8fd107",
+      "fileLines": 5754
+    },
+    {
+      "city": "Limeira",
+      "uf": "SP",
+      "municipality": "66397",
+      "zone": "0066",
+      "section": "0200",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/66397/0066/0200/6334523466325945557668486343544c663133494462363051776c7761354a504972597a364e68506945553d/o03221sp6639700660200-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/66397/0066/0200/p003221-sp-m66397-z0066-s0200-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/66397/0066/0200/6334523466325945557668486343544c663133494462363051776c7761354a504972597a364e68506945553d/o03221sp6639700660200-vota.vsc",
+      "sha512": "6226274f966c9113c82cd8ebefc7b142687d479171b17da8cd8a8f27e36a2d76b6f6a5282561570a3f0d9011e57b58d2211d3d3f1af09f9bfaa93dd684ef318b",
+      "sha256": "638864446a59b7989dc349b36b1d754f76a1835cec3f9ff836802acfc378d650",
+      "fileLines": 10058
+    },
+    {
+      "city": "São Paulo",
+      "uf": "SP",
+      "municipality": "71072",
+      "zone": "0255",
+      "section": "0478",
+      "turn": 1,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/71072/0255/0478/2b3246536742566f786d493569754b533457316d726454374b6e656a624877672b556d47725a2b654163673d/o03220sp7107202550478-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/71072/0255/0478/p003220-sp-m71072-z0255-s0478-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3220/dados/sp/71072/0255/0478/2b3246536742566f786d493569754b533457316d726454374b6e656a624877672b556d47725a2b654163673d/o03220sp7107202550478-vota.vsc",
+      "sha512": "2ccbf192d0e86394a951fa704596fce207894d456461600ffbde2e929929a671d83635a93480c712cde0aa5a452e51d2c790ac3cecc7cf532be7403a509c3efd",
+      "sha256": "1e1f09e6c3cb519ba4d2c9e2406f83ab78f021538af79e6d32965b9ded6dc817",
+      "fileLines": 6955
+    },
+    {
+      "city": "São Paulo",
+      "uf": "SP",
+      "municipality": "71072",
+      "zone": "0255",
+      "section": "0478",
+      "turn": 2,
+      "log": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/71072/0255/0478/563144684a725a4b736f5a786d3378546f5a3830792d483441534a6758577545514d6d2d35734e465343513d/o03221sp7107202550478-log.jez",
+      "aux": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/71072/0255/0478/p003221-sp-m71072-z0255-s0478-aux.json",
+      "vsc": "https://resultados.tse.jus.br/oficial/ele2026/arquivo-urna/3221/dados/sp/71072/0255/0478/563144684a725a4b736f5a786d3378546f5a3830792d483441534a6758577545514d6d2d35734e465343513d/o03221sp7107202550478-vota.vsc",
+      "sha512": "da1946de809bd153245b983f2116d7527a4f0008539f753f96e571741286e724368e82ad1d9a4e16f23968a08673ea51de3a91bdb4fb17f39d0e3998c2f3eda1",
+      "sha256": "b7899d63533a537af90dbaea053b6a87942ed1812b5b7803776a3cf1437bed09",
+      "fileLines": 11845
+    }
+  ],
+  "cases": [
+    {
+      "cities": [
+        "Bragança",
+        "Rio Maria"
+      ],
+      "turn": 1,
+      "reportedSeconds": 2,
+      "requestSeconds": 2,
+      "registrationSeconds": 3,
+      "sameLiteralTitle": true,
+      "repeatedTitleAfterVoting": {
+        "Bragança": {
+          "request": {
+            "line": 5982,
+            "time": "17:07:51"
+          },
+          "registration": {
+            "line": 5984,
+            "time": "17:07:57"
+          },
+          "context": [
+            {
+              "line": 5983,
+              "time": "17:07:57",
+              "message": "Mesário [título] não é eleitor da seção"
+            }
+          ],
+          "urn": "02391612"
+        },
+        "Rio Maria": {
+          "request": {
+            "line": 6468,
+            "time": "17:07:53"
+          },
+          "registration": {
+            "line": 6470,
+            "time": "17:08:00"
+          },
+          "context": [
+            {
+              "line": 6469,
+              "time": "17:07:59",
+              "message": "Mesário [título] não é eleitor da seção"
+            }
+          ],
+          "urn": "01785534"
+        }
+      },
+      "comparisonTraces": {
+        "Bragança": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 707,
+                  "time": "08:02:24"
+                },
+                "registration": {
+                  "line": 709,
+                  "time": "08:02:32"
+                },
+                "context": [
+                  {
+                    "line": 708,
+                    "time": "08:02:31",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02391612"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 5982,
+                  "time": "17:07:51"
+                },
+                "registration": {
+                  "line": 5984,
+                  "time": "17:07:57"
+                },
+                "context": [
+                  {
+                    "line": 5983,
+                    "time": "17:07:57",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02391612"
+              }
+            ]
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 6679,
+                  "time": "07:40:23"
+                },
+                "registration": {
+                  "line": 6681,
+                  "time": "07:40:29"
+                },
+                "context": [
+                  {
+                    "line": 6680,
+                    "time": "07:40:29",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02391612"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 10000,
+                  "time": "17:07:24"
+                },
+                "registration": {
+                  "line": 10010,
+                  "time": "17:07:31"
+                },
+                "context": [
+                  {
+                    "line": 10009,
+                    "time": "17:07:31",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02391612"
+              }
+            ]
+          }
+        },
+        "Rio Maria": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 548,
+                  "time": "07:27:54"
+                },
+                "registration": {
+                  "line": 550,
+                  "time": "07:28:01"
+                },
+                "context": [
+                  {
+                    "line": 549,
+                    "time": "07:28:00",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "01785534"
+              }
+            ],
+            "after": []
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 7065,
+                  "time": "07:24:46"
+                },
+                "registration": {
+                  "line": 7067,
+                  "time": "07:24:59"
+                },
+                "context": [
+                  {
+                    "line": 7066,
+                    "time": "07:24:58",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "01785534"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 10742,
+                  "time": "17:01:41"
+                },
+                "registration": {
+                  "line": 10744,
+                  "time": "17:01:48"
+                },
+                "context": [
+                  {
+                    "line": 10743,
+                    "time": "17:01:47",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "01785534"
+              }
+            ]
+          }
+        }
+      },
+      "compatibleEdit": {
+        "omissionPosition": 7,
+        "leftZeroPadding": true
+      },
+      "stableCompanionsInSecondCity": 3,
+      "repeatedTitleAuthorizationEvents": {
+        "Bragança": 2,
+        "Rio Maria": 0
+      },
+      "alternativeTitleAuthorizationEventsInSecondCity": 0
+    },
+    {
+      "cities": [
+        "Porto Seguro",
+        "Casa Nova"
+      ],
+      "turn": 2,
+      "reportedSeconds": 22,
+      "requestSeconds": 22,
+      "registrationSeconds": 21,
+      "sameLiteralTitle": true,
+      "repeatedTitleAfterVoting": {
+        "Porto Seguro": {
+          "request": {
+            "line": 10064,
+            "time": "17:02:46"
+          },
+          "registration": {
+            "line": 10067,
+            "time": "17:02:54"
+          },
+          "context": [
+            {
+              "line": 10065,
+              "time": "17:02:54",
+              "message": "Digital capturada não corresponde a digital do eleitor"
+            },
+            {
+              "line": 10066,
+              "time": "17:02:54",
+              "message": "Mesário [título] é eleitor da seção"
+            }
+          ],
+          "urn": "02049518"
+        },
+        "Casa Nova": {
+          "request": {
+            "line": 11397,
+            "time": "17:03:08"
+          },
+          "registration": {
+            "line": 11399,
+            "time": "17:03:15"
+          },
+          "context": [
+            {
+              "line": 11398,
+              "time": "17:03:14",
+              "message": "Mesário [título] não é eleitor da seção"
+            }
+          ],
+          "urn": "02272888"
+        }
+      },
+      "comparisonTraces": {
+        "Porto Seguro": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 583,
+                  "time": "07:18:42"
+                },
+                "registration": {
+                  "line": 586,
+                  "time": "07:18:53"
+                },
+                "context": [
+                  {
+                    "line": 584,
+                    "time": "07:18:53",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 585,
+                    "time": "07:18:53",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02049518"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 5852,
+                  "time": "17:19:23"
+                },
+                "registration": {
+                  "line": 5855,
+                  "time": "17:19:31"
+                },
+                "context": [
+                  {
+                    "line": 5853,
+                    "time": "17:19:31",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 5854,
+                    "time": "17:19:31",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02049518"
+              }
+            ]
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 6465,
+                  "time": "07:13:01"
+                },
+                "registration": {
+                  "line": 6468,
+                  "time": "07:13:07"
+                },
+                "context": [
+                  {
+                    "line": 6466,
+                    "time": "07:13:07",
+                    "message": "Realizada a conferência da biometria do mesário"
+                  },
+                  {
+                    "line": 6467,
+                    "time": "07:13:07",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02049518"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 10064,
+                  "time": "17:02:46"
+                },
+                "registration": {
+                  "line": 10067,
+                  "time": "17:02:54"
+                },
+                "context": [
+                  {
+                    "line": 10065,
+                    "time": "17:02:54",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 10066,
+                    "time": "17:02:54",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02049518"
+              }
+            ]
+          }
+        },
+        "Casa Nova": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 818,
+                  "time": "07:16:13"
+                },
+                "registration": {
+                  "line": 821,
+                  "time": "07:16:20"
+                },
+                "context": [
+                  {
+                    "line": 819,
+                    "time": "07:16:20",
+                    "message": "Realizada a conferência da biometria do mesário"
+                  },
+                  {
+                    "line": 820,
+                    "time": "07:16:20",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02272888"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 7049,
+                  "time": "18:07:51"
+                },
+                "registration": {
+                  "line": 7052,
+                  "time": "18:07:57"
+                },
+                "context": [
+                  {
+                    "line": 7050,
+                    "time": "18:07:56",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 7051,
+                    "time": "18:07:56",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02272888"
+              }
+            ]
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 7655,
+                  "time": "07:31:23"
+                },
+                "registration": {
+                  "line": 7658,
+                  "time": "07:31:33"
+                },
+                "context": [
+                  {
+                    "line": 7656,
+                    "time": "07:31:32",
+                    "message": "Realizada a conferência da biometria do mesário"
+                  },
+                  {
+                    "line": 7657,
+                    "time": "07:31:32",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02272888"
+              }
+            ],
+            "after": []
+          }
+        }
+      },
+      "compatibleEdit": {
+        "omissionPosition": 2,
+        "duplicationPositionAfterOmission": 6
+      },
+      "stableCompanionsInSecondCity": 3,
+      "repeatedTitleAuthorizationEvents": {
+        "Porto Seguro": 0,
+        "Casa Nova": 0
+      },
+      "alternativeTitleAuthorizationEventsInSecondCity": 4
+    },
+    {
+      "cities": [
+        "Limeira",
+        "São Paulo"
+      ],
+      "turn": 1,
+      "reportedSeconds": 23,
+      "requestSeconds": 23,
+      "registrationSeconds": 19,
+      "sameLiteralTitle": true,
+      "repeatedTitleAfterVoting": {
+        "Limeira": {
+          "request": {
+            "line": 5708,
+            "time": "17:02:15"
+          },
+          "registration": {
+            "line": 5710,
+            "time": "17:02:24"
+          },
+          "context": [
+            {
+              "line": 5709,
+              "time": "17:02:24",
+              "message": "Mesário [título] não é eleitor da seção"
+            }
+          ],
+          "urn": "02322648"
+        },
+        "São Paulo": {
+          "request": {
+            "line": 6914,
+            "time": "17:02:38"
+          },
+          "registration": {
+            "line": 6916,
+            "time": "17:02:43"
+          },
+          "context": [
+            {
+              "line": 6915,
+              "time": "17:02:43",
+              "message": "Mesário [título] não é eleitor da seção"
+            }
+          ],
+          "urn": "02348805"
+        }
+      },
+      "comparisonTraces": {
+        "Limeira": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 642,
+                  "time": "07:08:56"
+                },
+                "registration": {
+                  "line": 644,
+                  "time": "07:09:08"
+                },
+                "context": [
+                  {
+                    "line": 643,
+                    "time": "07:09:06",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02322648"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 5708,
+                  "time": "17:02:15"
+                },
+                "registration": {
+                  "line": 5710,
+                  "time": "17:02:24"
+                },
+                "context": [
+                  {
+                    "line": 5709,
+                    "time": "17:02:24",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02322648"
+              }
+            ]
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 6494,
+                  "time": "07:29:50"
+                },
+                "registration": {
+                  "line": 6496,
+                  "time": "07:30:06"
+                },
+                "context": [
+                  {
+                    "line": 6495,
+                    "time": "07:30:05",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02322648"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 10012,
+                  "time": "17:01:27"
+                },
+                "registration": {
+                  "line": 10014,
+                  "time": "17:01:37"
+                },
+                "context": [
+                  {
+                    "line": 10013,
+                    "time": "17:01:35",
+                    "message": "Mesário [título] não é eleitor da seção"
+                  }
+                ],
+                "urn": "02322648"
+              }
+            ]
+          }
+        },
+        "São Paulo": {
+          "1": {
+            "before": [
+              {
+                "request": {
+                  "line": 656,
+                  "time": "07:25:32"
+                },
+                "registration": {
+                  "line": 659,
+                  "time": "07:25:47"
+                },
+                "context": [
+                  {
+                    "line": 657,
+                    "time": "07:25:46",
+                    "message": "Realizada a conferência da biometria do mesário"
+                  },
+                  {
+                    "line": 658,
+                    "time": "07:25:46",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02348805"
+              }
+            ],
+            "after": []
+          },
+          "2": {
+            "before": [
+              {
+                "request": {
+                  "line": 7522,
+                  "time": "07:10:37"
+                },
+                "registration": {
+                  "line": 7525,
+                  "time": "07:10:54"
+                },
+                "context": [
+                  {
+                    "line": 7523,
+                    "time": "07:10:54",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 7524,
+                    "time": "07:10:54",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02348805"
+              }
+            ],
+            "after": [
+              {
+                "request": {
+                  "line": 11785,
+                  "time": "17:03:36"
+                },
+                "registration": {
+                  "line": 11788,
+                  "time": "17:03:41"
+                },
+                "context": [
+                  {
+                    "line": 11786,
+                    "time": "17:03:40",
+                    "message": "Digital capturada não corresponde a digital do eleitor"
+                  },
+                  {
+                    "line": 11787,
+                    "time": "17:03:40",
+                    "message": "Mesário [título] é eleitor da seção"
+                  }
+                ],
+                "urn": "02348805"
+              }
+            ]
+          }
+        }
+      },
+      "compatibleEdit": {
+        "omissionPosition": 4,
+        "leftZeroPadding": true
+      },
+      "stableCompanionsInSecondCity": 2,
+      "repeatedTitleAuthorizationEvents": {
+        "Limeira": 0,
+        "São Paulo": 0
+      },
+      "alternativeTitleAuthorizationEventsInSecondCity": 2
+    }
+  ],
+  "limits": [
+    "Comparação entre carimbos dos logs, sem aferição dos relógios.",
+    "SHA-512 encontrado no VSC, sem validação criptográfica da assinatura.",
+    "Títulos pessoais omitidos; conferência de identidade depende dos documentos e dados competentes."
+  ]
+}

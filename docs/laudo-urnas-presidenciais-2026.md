@@ -2,6 +2,8 @@
 
 Laudo técnico sobre o segundo turno presidencial brasileiro · 28 de novembro de 2026
 
+[Complemento sobre o corte das 17h, a abstenção e os relatos de voto em nome de ausentes](urna-17h-e-ausencias.md) · [Prompts e respostas para checagem](prompts-checagem-urnas-2026.md)
+
 ## Conclusão do laudo
 
 As alegações examinadas **não demonstram fraude sistêmica nem alteração do resultado presidencial de 2026**. A recontagem do CSV oficial por seção, conciliado com o detalhe de votação, chegou aos números proclamados para os dois finalistas. A margem foi de **4.430.191 votos**. A conclusão abrange os mecanismos e as fontes examinados até 28 de novembro de 2026.

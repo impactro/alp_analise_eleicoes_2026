@@ -1,0 +1,223 @@
+{
+  "source": {
+    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/detalhe_votacao_secao/detalhe_votacao_secao_2026.zip",
+    "sha256": "8ef9ce3a85cde260471faf7a83a9b4f5ccf3993fdda942aacaa658574344789c",
+    "archiveBytes": 234357769,
+    "member": "detalhe_votacao_secao_2026_BR.csv",
+    "generatedAtSource": "26/10/2026 09:49:06",
+    "timestampTimeZone": null
+  },
+  "scope": "Brasil sem exterior, presidente, seções instaladas e não anuladas",
+  "totalsByTurn": {
+    "1": {
+      "sections": 497897,
+      "eligible": 157828968,
+      "attendance": 124934069
+    },
+    "2": {
+      "sections": 497897,
+      "eligible": 157828819,
+      "attendance": 127854631
+    }
+  },
+  "matched": 497897,
+  "firstOnly": 0,
+  "secondOnly": 0,
+  "samePollingPlaceAndEligibleTotal": 442108,
+  "stableSectionsAtLeast100Eligible": 439479,
+  "stableSectionsAtLeast100EligibleAndDelta20pp": {
+    "rise": 7,
+    "fall": 229
+  },
+  "byUfMatched": {
+    "AC": {
+      "sections": 2270,
+      "attendance1": 488330,
+      "attendance2": 453654,
+      "net": -34676,
+      "rateDeltaPp": -5.6467
+    },
+    "AL": {
+      "sections": 7101,
+      "attendance1": 1938428,
+      "attendance2": 1951632,
+      "net": 13204,
+      "rateDeltaPp": 0.5421
+    },
+    "AM": {
+      "sections": 8157,
+      "attendance1": 2234549,
+      "attendance2": 2192059,
+      "net": -42490,
+      "rateDeltaPp": -1.5197
+    },
+    "AP": {
+      "sections": 1914,
+      "attendance1": 476562,
+      "attendance2": 429975,
+      "net": -46587,
+      "rateDeltaPp": -8.0641
+    },
+    "BA": {
+      "sections": 35476,
+      "attendance1": 9053601,
+      "attendance2": 9422047,
+      "net": 368446,
+      "rateDeltaPp": 3.2559
+    },
+    "CE": {
+      "sections": 23765,
+      "attendance1": 5910471,
+      "attendance2": 6024843,
+      "net": 114372,
+      "rateDeltaPp": 1.635
+    },
+    "DF": {
+      "sections": 6969,
+      "attendance1": 1831396,
+      "attendance2": 1868280,
+      "net": 36884,
+      "rateDeltaPp": 1.6085
+    },
+    "ES": {
+      "sections": 9844,
+      "attendance1": 2352282,
+      "attendance2": 2409214,
+      "net": 56932,
+      "rateDeltaPp": 1.9067
+    },
+    "GO": {
+      "sections": 15686,
+      "attendance1": 3971587,
+      "attendance2": 4047280,
+      "net": 75693,
+      "rateDeltaPp": 1.4931
+    },
+    "MA": {
+      "sections": 18093,
+      "attendance1": 4160343,
+      "attendance2": 4127771,
+      "net": -32572,
+      "rateDeltaPp": -0.6274
+    },
+    "MG": {
+      "sections": 52062,
+      "attendance1": 12637274,
+      "attendance2": 13044203,
+      "net": 406929,
+      "rateDeltaPp": 2.4866
+    },
+    "MS": {
+      "sections": 7106,
+      "attendance1": 1541220,
+      "attendance2": 1594460,
+      "net": 53240,
+      "rateDeltaPp": 2.6296
+    },
+    "MT": {
+      "sections": 8287,
+      "attendance1": 2052133,
+      "attendance2": 2085334,
+      "net": 33201,
+      "rateDeltaPp": 1.2563
+    },
+    "PA": {
+      "sections": 20827,
+      "attendance1": 5066504,
+      "attendance2": 4989573,
+      "net": -76931,
+      "rateDeltaPp": -1.2242
+    },
+    "PB": {
+      "sections": 10712,
+      "attendance1": 2683988,
+      "attendance2": 2743560,
+      "net": 59572,
+      "rateDeltaPp": 1.8363
+    },
+    "PE": {
+      "sections": 21418,
+      "attendance1": 5911062,
+      "attendance2": 6126467,
+      "net": 215405,
+      "rateDeltaPp": 2.9846
+    },
+    "PI": {
+      "sections": 10225,
+      "attendance1": 2240883,
+      "attendance2": 2239830,
+      "net": -1053,
+      "rateDeltaPp": -0.037
+    },
+    "PR": {
+      "sections": 27142,
+      "attendance1": 6841457,
+      "attendance2": 7059339,
+      "net": 217882,
+      "rateDeltaPp": 2.5298
+    },
+    "RJ": {
+      "sections": 37675,
+      "attendance1": 9859802,
+      "attendance2": 10077449,
+      "net": 217647,
+      "rateDeltaPp": 1.6935
+    },
+    "RN": {
+      "sections": 8115,
+      "attendance1": 2171013,
+      "attendance2": 2232823,
+      "net": 61810,
+      "rateDeltaPp": 2.3225
+    },
+    "RO": {
+      "sections": 4698,
+      "attendance1": 991080,
+      "attendance2": 988489,
+      "net": -2591,
+      "rateDeltaPp": -0.2067
+    },
+    "RR": {
+      "sections": 1519,
+      "attendance1": 332772,
+      "attendance2": 308597,
+      "net": -24175,
+      "rateDeltaPp": -6.0245
+    },
+    "RS": {
+      "sections": 27547,
+      "attendance1": 6702903,
+      "attendance2": 6889638,
+      "net": 186735,
+      "rateDeltaPp": 2.1932
+    },
+    "SC": {
+      "sections": 17326,
+      "attendance1": 4648159,
+      "attendance2": 4762303,
+      "net": 114144,
+      "rateDeltaPp": 1.9899
+    },
+    "SE": {
+      "sections": 5923,
+      "attendance1": 1439082,
+      "attendance2": 1466659,
+      "net": 27577,
+      "rateDeltaPp": 1.5868
+    },
+    "SP": {
+      "sections": 103656,
+      "attendance1": 26431992,
+      "attendance2": 27364389,
+      "net": 932397,
+      "rateDeltaPp": 2.7308
+    },
+    "TO": {
+      "sections": 4384,
+      "attendance1": 965196,
+      "attendance2": 954763,
+      "net": -10433,
+      "rateDeltaPp": -0.8839
+    }
+  }
+}
