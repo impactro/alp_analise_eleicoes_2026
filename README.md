@@ -17,6 +17,10 @@ Revisão de referência: `4a12ed014cf7927df24226f900450db7fe5b1a22`.
 
 ## Reproduza as checagens dos vídeos
 
+- **Os 14 milhões de votos entre turnos.** Refaça os totais de Ceilândia, a
+  participação de Lula no ganho somado e o teste dos municípios com redução de
+  comparecimento. [Método e fontes](docs/reel-dogas-metodo.md) ·
+  [Script](scripts/conferir_reel_dogas.py) · [Saída](resultados/reel-dogas.json).
 - **Registros de mesários em duas cidades.** Confira os três pares e a
   diferença entre pedido de leitura biométrica e registro de presença.
   [Parecer](docs/laudo-mesarios-reel-2026.md) ·
