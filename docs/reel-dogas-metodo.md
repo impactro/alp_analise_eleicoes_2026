@@ -1,5 +1,7 @@
 # Os 14 milhões entre turnos — checagem do Reel de Konstantinos Dogas
 
+Assista ao episódio 2 do Pergunte Aí. [YouTube Shorts](https://www.youtube.com/shorts/hS_2kSnki_E) · [Instagram Reels](https://www.instagram.com/reel/DggA2PjvPMJ/)
+
 O Reel combina números de duas escalas. Entre **00:29 e 00:41**, mostra o
 placar de uma seção de Ceilândia. Entre **00:48 e 01:05**, propõe uma
 interpretação nacional. Entre **01:40 e 02:02**, discute municípios em que o
@@ -19,23 +21,36 @@ que ainda depende da especificação do autor. [Reel original](https://www.insta
 Baixe o [ZIP de votação por seção para presidente](https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2026_BR.zip)
 e o [ZIP de detalhe por seção](https://cdn.tse.jus.br/estatistica/sead/odsele/detalhe_votacao_secao/detalhe_votacao_secao_2026.zip).
 Os dois fazem parte da página [Resultados 2026 do TSE](https://dadosabertos.tse.jus.br/dataset/resultados-2026).
-A saída registra as edições e SHA-256. Leia só o CSV nacional de cada ZIP
-para evitar contar de novo os membros estaduais.
+A partir da raiz do repositório, guarde os ZIPs em `local/`. O script confere
+o SHA-256 dos dois arquivos com a edição de referência e lê somente
+`votacao_secao_2026_BR.csv` e `detalhe_votacao_secao_2026_BR.csv` dentro deles.
+Os hashes, as datas de geração e os nomes dos membros estão na
+[saída conferida](../resultados/reel-dogas.json).
 
-1. Filtre eleição ordinária (`CD_TIPO_ELEICAO = 2`) e presidente (`CD_CARGO = 1`).
-   Separe por `NR_TURNO`. Some `QT_VOTOS` por `NR_VOTAVEL` 13 e 22. Na conta
+1. Filtre o ano de 2026, eleição ordinária (`CD_TIPO_ELEICAO = 2`) e presidente
+   (`CD_CARGO = 1`). Separe por `NR_TURNO` e some `QT_VOTOS` por `NR_VOTAVEL`
+   13 e 22. Para Ceilândia, use apenas DF, zona 8 e seção 646. Na conta
    nacional, mantenha Brasil e exterior.
-2. Subtraia o primeiro turno do segundo em cada candidatura. Divida o ganho de
-   Lula pela soma dos ganhos. O denominador não representa eleitores únicos.
-3. No detalhe, restrinja o teste municipal às seções instaladas e não anuladas no
-   território nacional. Some `QT_COMPARECIMENTO` por `SG_UF`, `CD_MUNICIPIO`
-   e turno. Mantenha as chaves presentes nos dois turnos com menos
-   comparecimentos no segundo. Junte os votos de Flávio das seções desse
-   universo e subtraia **6.164.892 − 6.205.003**.
+2. Subtraia o primeiro turno do segundo para cada candidatura. Lula
+   teve **64.256.232 − 53.879.538 = 10.376.694** e Flávio Bolsonaro teve
+   **59.826.041 − 56.104.503 = 3.721.538**. Os ganhos somam **14.098.232**.
+   A participação de Lula nessa soma é **100 × 10.376.694 ÷ 14.098.232 =
+   73,6028%**. O denominador reúne duas diferenças agregadas.
+3. Para o teste municipal, exclua o exterior (`SG_UF = ZZ`) no arquivo de
+   detalhe e mantenha as seções instaladas e não anuladas
+   (`ST_SECAO_INSTALADA = SIM`, `ST_SECAO_ANULADA = NÃO`). Some
+   `QT_COMPARECIMENTO` por UF, código de município e turno. Das 5.571 chaves
+   municipais presentes nos dois turnos, mantenha as 1.126 em que o
+   comparecimento absoluto caiu. Cruze as seções elegíveis de cada turno
+   com a votação do candidato 22 pelas chaves de UF, município, zona e
+   seção dentro do mesmo turno. O saldo desse grupo é **6.164.892 −
+   6.205.003 = −40.111**.
 
 ```sh
-python -m scripts.conferir_reel_dogas --votes votacao_secao_2026_BR.zip --detail detalhe_votacao_secao_2026.zip
+python -X utf8 -m scripts.conferir_reel_dogas --votes local/votacao_secao_2026_BR.zip --detail local/detalhe_votacao_secao_2026.zip > local/reel-dogas.json
 ```
 
-Para propor uma revisão, inclua a fonte original, a edição, os filtros, as
-chaves, o comando e o resultado que outra pessoa deve obter. [Script](../scripts/conferir_reel_dogas.py) · [Saída conferida](../resultados/reel-dogas.json)
+Compare os campos `ceilandiaZone8Section646`, `sumOfGains`, `lulaPctOfSum` e
+`flavioNetInDecliningMunicipalities` com a referência. Se o TSE trocar uma
+edição, registre o novo hash e compare as versões antes de atualizar o
+resultado. [Script](../scripts/conferir_reel_dogas.py) · [Saída conferida](../resultados/reel-dogas.json) · [Como enviar uma correção](../README.md#abra-o-método-e-contribua)

@@ -17,15 +17,16 @@ Revisão de referência: `4a12ed014cf7927df24226f900450db7fe5b1a22`.
 
 ## Reproduza as checagens dos vídeos
 
-- **Os 14 milhões de votos entre turnos.** Refaça os totais de Ceilândia, a
-  participação de Lula no ganho somado e o teste dos municípios com redução de
-  comparecimento. [Método e fontes](docs/reel-dogas-metodo.md) ·
-  [Script](scripts/conferir_reel_dogas.py) · [Saída](resultados/reel-dogas.json).
-- **Registros de mesários em duas cidades.** Confira os três pares e a
-  diferença entre pedido de leitura biométrica e registro de presença.
-  [Parecer](docs/laudo-mesarios-reel-2026.md) ·
-  [URLs oficiais, linhas, horários e hashes](resultados/mesarios-reel-2026.json) ·
-  [Script Python](scripts/conferir_mesarios_reel.py).
+| Episódio do Pergunte Aí | Assista | Refaça |
+| --- | --- | --- |
+| 1. O que os 2 segundos nos logs das urnas mostram? | [YouTube Shorts](https://www.youtube.com/shorts/oLzGEwxT-ko) · [Instagram Reels](https://www.instagram.com/reel/DggA0cfuIF7/) | [Fontes e passo a passo dos três pares](docs/laudo-mesarios-reel-2026.md#onde-baixar-e-como-conferir) · [Resultado com URLs oficiais, linhas, horários e hashes](resultados/mesarios-reel-2026.json) |
+| 2. De onde vêm os 14 milhões? | [YouTube Shorts](https://www.youtube.com/shorts/hS_2kSnki_E) · [Instagram Reels](https://www.instagram.com/reel/DggA2PjvPMJ/) | [Fontes e passo a passo de Ceilândia, totais nacionais e comparecimento](docs/reel-dogas-metodo.md#arquivos-e-passos) · [Resultado com edições e hashes](resultados/reel-dogas.json) |
+
+Os dois métodos usam Python 3.12 ou posterior e a biblioteca padrão. Execute
+os comandos na raiz do repositório.
+
+### Análise complementar
+
 - **As 17h e as hipóteses sobre ausentes.** Confira os recortes por horário,
   o limite aritmético e a comparação de comparecimento entre turnos.
   [Método e fontes](docs/urna-17h-e-ausencias.md) ·
@@ -34,11 +35,15 @@ Revisão de referência: `4a12ed014cf7927df24226f900450db7fe5b1a22`.
 
 ### Abra o método e contribua
 
-Envie um pull request neste repositório com a alegação exata, a URL da fonte
-original, edição e cobertura, os filtros e chaves usados, o comando que refaz
-a conta e uma saída pequena para conferência. Se o resultado for diferente,
-mostre a etapa em que diverge e o que a evidência permite concluir. Mantenha
-títulos eleitorais mascarados e referencie os brutos na fonte oficial.
+1. [Crie um fork](https://github.com/impactro/alp_analise_eleicoes_2026/fork),
+   escolha um nome para a sua branch e refaça a checagem pelo guia do episódio.
+2. No seu fork, registre a alegação exata e o minuto do vídeo, a URL e a edição
+   dos dados (com SHA-256), os filtros, chaves e fórmulas, o comando completo e
+   uma saída pequena para conferência. Se houver divergência, indique a
+   primeira etapa em que os resultados se separam e o que a evidência permite
+   concluir. Mantenha títulos eleitorais mascarados e deixe os dados brutos
+   na fonte oficial.
+3. Envie a branch ao seu fork e [abra um pull request no ALP](https://github.com/impactro/alp_analise_eleicoes_2026/compare).
 
 Traga também sua pergunta ou o link do vídeo ao [Pergunte Aí](https://conhecimento.crania.ia.br/pergunteai).
 
